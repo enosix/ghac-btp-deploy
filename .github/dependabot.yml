@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # "/" covers both action.yml and .github/workflows
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      actions:
+        patterns: ["*"]
+    cooldown:
+      default-days: 7
